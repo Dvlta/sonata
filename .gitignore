@@ -1,0 +1,11 @@
+docs/
+data/
+cynical.mp3
+endlessly.mp3
+fur-elise-edm.mp3
+artifacts/
+.env
+__pycache__/
+.venv/
+*.pyc
+artifacts/spotify/tokens.json

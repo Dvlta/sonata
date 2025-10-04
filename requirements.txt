@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+numpy
+scipy
+librosa
+soundfile
+hnswlib
+faiss-cpu
+torch
+torchaudio
+transformers
+python-multipart
+spotipy
